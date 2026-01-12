@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Moja Lista Todo</h1>
+        
+        <div class="add-todo">
+            <input 
+                type="text" 
+                id="todoInput" 
+                placeholder="Dodaj nowe zadanie..."
+                maxlength="200"
+            />
+            <button id="addBtn" onclick="addTodo()">Dodaj</button>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" onclick="filterTodos('all')">Wszystkie</button>
+            <button class="filter-btn" onclick="filterTodos('active')">Aktywne</button>
+            <button class="filter-btn" onclick="filterTodos('completed')">Ukończone</button>
+        </div>
+
+        <div id="todoList" class="todo-list">
+            <!-- Tutaj będą się pojawiać todo items -->
+        </div>
+
+        <div id="emptyState" class="empty-state">
+            <p>🎉 Brak zadań! Dodaj coś nowego.</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
